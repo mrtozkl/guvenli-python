@@ -18,7 +18,7 @@ Yazılım geliştirme, model geliştirme ve veri analiziyle ilgilenenler için T
 5. Kişisel veriler, sorgular ve güvenli paylaşım
 6. Şüpheli olayları bildirme ve güvenli dönüş
 
-Videolar sessizdir. Anlatım Türkçe olarak ekranda yer alır. Her bölümün sonunda bir vaka çözülür. 10 sorudan en az 8 doğru yanıt hedeflenir. Eğitimdeki Kaynaklar bölümünde teknik belgeler bulunur.
+Videolarda Türkçe sesli anlatım ve ekranda açıklamalar bulunur. Her bölümün sonunda bir vaka çözülür. 10 sorudan en az 8 doğru yanıt hedeflenir. Eğitimdeki Kaynaklar bölümünde teknik belgeler bulunur.
 
 ## Kullanım ve gizlilik
 

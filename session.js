@@ -46,4 +46,4 @@ function go(view,play=false){capture();dispose();attempt=-1;S.view=view;render(p
 function openLesson(i,play=false){if(i<0||i>Math.min(5,S.done)||S.test&&!S.test.ended)return;
  capture();dispose();S.i=i;S.view='lesson';attempt=-1;render(play)}
 function navigate(){if(S.test)go(S.test.ended?'result':'quiz');else if(S.done===6)go('ready');else openLesson(S.done,true)}
-function movieSrc(i){return 'media/lesson-'+(i+1)+'.mp4'}
+function movieSrc(i){return 'media/lesson-'+(i+1)+'.mp4?ses=1'}
