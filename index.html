@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: 'self'; media-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Güvenli Python kullanımı · Etkileşimli eğitim</title>
+<meta name="description" content="Yazılım tedarik zinciri, Python paketleri, notebook ve model güvenliği. Kısa videolar, 18 vaka ve 10 soruluk Türkçe öz değerlendirme.">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap hd">
+<button class="brand" data-act="home" aria-label="Eğitim başlangıç sayfası"><img height="31" width="31" alt="" src="icon.svg">Kod Güvenliği</button><span class="divider"></span><span class="unit">Python</span>
+<div class="push"></div>
+<button class="flat" data-act="outline"><i data-icon="list"></i> Eğitim içeriği</button>
+<button class="flat" data-act="resources"><i data-icon="book"></i> Kaynaklar</button>
+</div></header>
+<div id="status" role="status"></div>
+<main class="wrap" id="main" tabindex="-1"></main>
+<footer class="wrap"><span id="save"></span><button data-act="help" class="quiet">Yardım ve kayıt bilgisi</button></footer>
+<dialog id="popup" aria-labelledby="modTitle"><div id="inside"></div></dialog>
+<template id="hero"><svg aria-hidden="true" focusable="false" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="face" x2=".28" y2="1"><stop stop-color="#55d8ff"/><stop offset=".3" stop-color="#1788fa"/><stop offset="1" stop-color="#0646c9"/></linearGradient>
+ <linearGradient id="edge" x2=".7" y2="1"><stop stop-color="#238dff"/><stop offset=".6" stop-color="#0b47ca"/><stop offset="1" stop-color="#062277"/></linearGradient>
+ <linearGradient id="cap" x1="0" y1="1" x2=".9" y2=".2"><stop stop-color="#c2f6ff"/><stop offset=".36" stop-color="#5fd8ff"/><stop offset="1" stop-color="#2084ff"/></linearGradient>
+ <linearGradient id="band" x2="0" y2="1"><stop stop-color="#fff7aa"/><stop offset=".6" stop-color="#ffd04c"/><stop offset="1" stop-color="#ffb023"/></linearGradient>
+ <linearGradient id="rim" x2=".25" y2="1"><stop stop-color="#e4fffb"/><stop offset=".4" stop-color="#67f1ff"/><stop offset="1" stop-color="#079aea"/></linearGradient>
+ <linearGradient id="glass" x2=".15" y2="1"><stop stop-color="#105da9"/><stop offset=".7" stop-color="#06367f"/><stop offset="1" stop-color="#052574"/></linearGradient>
+ <radialGradient id="sky"><stop stop-color="#008aff" stop-opacity=".66"/><stop offset="1" stop-color="#0064ee" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#a4eaff" opacity=".25"/></pattern>
+ <filter id="shine" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+ <g id="pack" stroke="#75ddff" stroke-width="1.6" stroke-linejoin="round">
+  <path d="M0 -105 116 -48 0 12 -116 -48Z" fill="url(#cap)"/>
+  <path d="M-116 -48 0 12V142L-116 81Z" fill="url(#face)"/>
+  <path d="M116 -48 0 12V142L116 81Z" fill="url(#edge)"/>
+  <path d="M-90 38 -29 70M-90 52 -49 74" stroke="#c5f8ff" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M-72 -70 -40 -86 76 -27 44 -10Z" fill="#fff19b" stroke="#fff8c8"/>
+  <path d="M44 -10 76 -27V23L61 21 44 41Z" fill="url(#band)" stroke="#fff295"/>
+  <path d="M-115 -47 0 13 115 -47" stroke="#c7faff" fill="none"/>
+ </g>
+ <g id="dot"><circle r="11" fill="#3acfff" opacity=".55" filter="url(#shine)"/><circle r="4" fill="#bbffff" stroke="#6deaff"/></g>
+ <g id="plate" stroke-linejoin="round">
+  <path d="M-158 0V12L0 92 158 12V0Z" fill="#03266e" stroke="#2073ec" stroke-width="2"/>
+  <path d="M-158 0 0 -80 158 0 0 80Z" fill="url(#glass)" stroke="#42b9ff" stroke-width="2"/>
+  <path d="M-144 0 0 -72 144 0 0 72Z" fill="none" stroke="#00c6ff" opacity=".75"/>
+ </g>
+</defs>
+<ellipse cx="331" cy="217" rx="320" ry="270" fill="url(#sky)"/>
+<path fill="url(#dots)" d="M70 0H640V400H70Z"/>
+<g fill="none" stroke="#48bffa">
+ <g opacity=".32"><path d="M0 270 218 160M0 357 553 80M3 430 620 120M200 430 641 210M369 430 643 292M520 416 641 355M616 384 66 109M506 416 27 177M349 411 8 240M234 428 5 313M651 312 167 70M666 237 231 20M653 146 348 -5"/></g>
+ <path d="M26 304 143 244 224 284M618 314 514 261 451 293M602 84 504 134 456 111M45 178 193 103 232 123" opacity=".85" stroke-width="1.6"/>
+ <ellipse cx="331" cy="212" rx="254" ry="133" transform="rotate(-15 331 212)" stroke-dasharray="5 9" opacity=".85"/>
+ <ellipse cx="331" cy="212" rx="282" ry="153" transform="rotate(-15 331 212)" opacity=".35"/>
+</g>
+<use href="#dot" x="143" y="244"/><use href="#dot" x="514" y="261"/><use href="#dot" x="193" y="103"/>
+<use href="#dot" x="602" y="84"/><use href="#dot" x="427" y="51"/><use href="#dot" x="248" y="361"/>
+<use href="#plate" transform="translate(327 277)"/><use href="#plate" transform="translate(327 254)"/>
+<path d="M169 254 327 334 485 254" filter="url(#shine)" stroke="#6efaff" stroke-width="9" fill="none"/>
+<use href="#pack" transform="translate(327 164) scale(.99)"/>
+<use href="#pack" transform="translate(115 192) scale(.305)"/>
+<use href="#pack" transform="translate(529 96) scale(.24)"/>
+<g transform="translate(385 220) rotate(8) skewY(-18)" stroke-linejoin="round">
+ <path d="M0 -80C20 -65 48 -58 71 -57V-8Q69 59 0 93Q-69 59 -71 -8V-57C-49 -58 -20 -65 0 -80Z" fill="#05286d" transform="translate(-9 -3)" stroke="#0c83e6" stroke-width="5"/>
+ <path d="M0 -80C20 -65 48 -58 71 -57V-8Q69 59 0 93Q-69 59 -71 -8V-57C-49 -58 -20 -65 0 -80Z" fill="url(#glass)" stroke="url(#rim)" stroke-width="8"/>
+ <path d="M0 -65C19 -52 40 -48 58 -46V-8Q58 44 0 78Q-58 44 -58 -8V-46C-40 -48 -19 -52 0 -65Z" fill="#158fe9" fill-opacity=".28" stroke="#29aeeb" stroke-width="1.5"/>
+ <path d="M-29 2 -8 24 32 -20" stroke-width="13" stroke-linecap="round" stroke="#3affda" fill="none" filter="url(#shine)"/>
+ <path d="M-29 2 -8 24 32 -20" stroke-width="12" stroke-linecap="round" stroke="#c4fff7" fill="none"/>
+</g>
+<g transform="translate(170 77) skewY(16)" fill="none" stroke="#a9ecff">
+ <rect x="-46" y="-30" width="92" height="60" rx="11" fill="#0e63bf" stroke-width="1.6"/>
+ <path d="m-16 -10 -12 10 12 10m33 -20 12 10 -12 10M4 -15 -5 15" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(537 213) skewY(-19)">
+ <rect x="-40" y="-30" width="80" height="60" rx="11" fill="#0c4799" stroke="#5ddfff" stroke-width="1.8"/>
+ <path d="M-18 13V2 M-1 13V-13 M16 13V-5" fill="none" stroke="#9fefff" stroke-width="8" stroke-linecap="round"/>
+</g>
+</svg>
+</template>
+<noscript>Bu eğitim için tarayıcınızda JavaScript etkin olmalıdır.</noscript>
+<script defer src="lessons.js"></script>
+<script defer src="questions.js"></script>
+<script defer src="cases.js"></script>
+<script defer src="icons.js"></script>
+<script defer src="session.js"></script>
+<script defer src="app.js"></script>
+</body></html>

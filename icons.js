@@ -1,0 +1,26 @@
+const paths={
+ code:'<path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/>',
+ model:'<circle cx="12" cy="4" r="2.5"/><circle cx="4" cy="18" r="2.5"/><circle cx="20" cy="18" r="2.5"/><circle cx="12" cy="13" r="2"/><path d="m10 6-5 9m9-9 5 9m-12 3h10M12 6.5V11M6 16.8l4-2.5m8 2.5-4-2.5"/>',
+ chart:'<path d="M3 3v18h18M8 15v-4m5 4V5m5 10V8"/>',
+ arrow:'<path d="M3 12h17m-7-7 7 7-7 7"/>',back:'<path d="M21 12H4m7-7-7 7 7 7"/>',
+ time:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ check:'<path d="m5 12 5 5L20 7"/>',
+ play:'<path d="M6 4v16l14-8Z" fill="currentColor"/>',
+ video:'<rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9v6l5-3Z"/>',
+ shield:'<path d="M12 2Q8 5 3.5 5v6c0 5 4.3 9 8.5 11 4.2-2 8.5-6 8.5-11V5Q16 5 12 2Z"/><path d="m8 12 3 3 5-6"/>',
+ box:'<path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10m-4-17 8.5 4.5v4"/>',
+ book:'<path d="M12 6C8 3 6 3 2 4v15c4-1 6-1 10 1 4-2 6-2 10-1V4c-4-1-6-1-10 2Zm0 0v14"/>',
+ notebook:'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 2v20M2 7h4m-4 5h4m-4 5h4"/>',
+ database:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/>',
+ alert:'<path d="M10 4Q12 .5 14 4l8 14q1 3-2 3H4q-3 0-2-3ZM12 9v4m0 3v.4"/>',
+ lock:'<rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/>',
+ exam:'<rect x="4" y="4" width="16" height="18" rx="2"/><rect x="8" y="2" width="8" height="5" fill="white" rx="1.5"/><path d="m8 14 3 3 5-6"/>',
+ x:'<path d="m5 5 14 14M5 19 19 5"/>',down:'<path d="m6 9 6 6 6-6"/>',
+ layers:'<path d="m12 2 10 5-10 5L2 7ZM2 12l10 5 10-5M2 17l10 5 10-5"/>',
+ list:'<path d="M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2"/>',
+ refresh:'<path d="M3 4v6h6m-6 0a9 9 0 1 1 1 7"/>',link:'<path d="M13 4h7v7m0-7L9 15m0-10H4v15h15v-5"/>',
+ print:'<path d="M6 9V3h12v6M6 18H3V9h18v9h-3"/><path d="M6 14h12v7H6z"/>',
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/>',
+ home:'<path d="m2 11 10-9 10 9M5 9v12h5v-7h4v7h5V9"/>'
+};
+const ico=(name,n=20)=>'<svg width="'+n+'" height="'+n+'" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round">'+paths[name]+'</svg>';
